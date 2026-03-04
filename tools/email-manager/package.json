@@ -1,0 +1,11 @@
+{
+  "name": "qq-email-manager",
+  "version": "1.0.0",
+  "description": "QQ Email Manager for 懒将军",
+  "main": "email-manager.js",
+  "type": "module",
+  "dependencies": {
+    "imapflow": "^1.0.155",
+    "nodemailer": "^6.9.7"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "last_update": "2026-03-01T21:55:58.404409",
+  "qwen-turbo": {
+    "available": true,
+    "tested_at": "2026-03-01T21:55:56.504627"
+  },
+  "qwen-plus": {
+    "available": true,
+    "tested_at": "2026-03-01T21:55:57.109628"
+  },
+  "qwen-max": {
+    "available": true,
+    "tested_at": "2026-03-01T21:55:57.692344"
+  },
+  "qwen-long": {
+    "available": true,
+    "tested_at": "2026-03-01T21:55:58.404385"
+  }
+}
